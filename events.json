@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Sunset Jazz Evening",
+    "category": "music",
+    "date": "2026-06-10",
+    "location": "Riverside Park",
+    "seats": 30,
+    "past": false
+  },
+  {
+    "id": 2,
+    "name": "Workshop on Baking",
+    "category": "workshop",
+    "date": "2026-06-12",
+    "location": "Community Kitchen",
+    "seats": 15,
+    "past": false
+  },
+  {
+    "id": 3,
+    "name": "5K Charity Run",
+    "category": "sports",
+    "date": "2026-06-15",
+    "location": "City Stadium",
+    "seats": 100,
+    "past": false
+  },
+  {
+    "id": 4,
+    "name": "Street Food Festival",
+    "category": "food",
+    "date": "2026-06-20",
+    "location": "Town Square",
+    "seats": 4,
+    "past": false
+  },
+  {
+    "id": 5,
+    "name": "Acoustic Night",
+    "category": "music",
+    "date": "2026-06-22",
+    "location": "The Garden Lounge",
+    "seats": 50,
+    "past": false
+  },
+  {
+    "id": 6,
+    "name": "Photography Workshop",
+    "category": "workshop",
+    "date": "2026-05-01",
+    "location": "Art Center",
+    "seats": 20,
+    "past": true
+  },
+  {
+    "id": 7,
+    "name": "Basketball Tournament",
+    "category": "sports",
+    "date": "2026-06-25",
+    "location": "Community Courts",
+    "seats": 0,
+    "past": false
+  },
+  {
+    "id": 8,
+    "name": "Cooking Masterclass",
+    "category": "food",
+    "date": "2026-06-28",
+    "location": "Chef Studio",
+    "seats": 12,
+    "past": false
+  }
+]

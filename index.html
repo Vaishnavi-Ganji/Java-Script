@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Local Community Event Portal</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">🌿 CommunityHub</div>
+      <nav>
+        <a href="#events">Events</a>
+        <a href="#register">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Discover Local Events</h1>
+    <p>Connect, celebrate, and grow with your community.</p>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search events by name..." />
+    </div>
+  </section>
+
+  <section class="filters" id="events">
+    <label>Filter by Category:</label>
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="music">Music</option>
+      <option value="workshop">Workshop</option>
+      <option value="sports">Sports</option>
+      <option value="food">Food</option>
+    </select>
+  </section>
+
+  <div id="loading" class="loading hidden">
+    <div class="spinner"></div>
+    <p>Loading events...</p>
+  </div>
+
+  <main id="eventsContainer" class="events-grid"></main>
+
+  <section class="register-section" id="register">
+    <h2>Register for an Event</h2>
+    <form id="registrationForm" novalidate>
+      <div class="form-group">
+        <label for="userName">Full Name</label>
+        <input type="text" id="userName" name="userName" placeholder="Jane Doe" />
+        <span class="error" id="nameError"></span>
+      </div>
+      <div class="form-group">
+        <label for="userEmail">Email Address</label>
+        <input type="email" id="userEmail" name="userEmail" placeholder="jane@example.com" />
+        <span class="error" id="emailError"></span>
+      </div>
+      <div class="form-group">
+        <label for="eventSelect">Select Event</label>
+        <select id="eventSelect" name="eventSelect">
+          <option value="">-- Choose an Event --</option>
+        </select>
+        <span class="error" id="eventError"></span>
+      </div>
+      <button type="submit" id="registerBtn">Register Now</button>
+      <div id="formMessage" class="form-message hidden"></div>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 CommunityHub · Built with ❤️ for the people</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
